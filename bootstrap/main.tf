@@ -29,7 +29,7 @@ data "aws_iam_policy_document" "github_trust" {
     condition {
       test     = "StringEquals"
       variable = "token.actions.githubusercontent.com:sub"
-      values   = ["repo:costantin0isaac/resume-backend:ref:refs/heads/main"]
+      values   = ["repo:costantin0isaac@208513684/resume-backend@1487267726:ref:refs/heads/main"]
     }
   }
 }
