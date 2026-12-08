@@ -15,7 +15,7 @@ data "aws_iam_policy_document" "frontend_trust" {
 
         condition {
             test = "StringEquals"
-            variable = "token.actions.githubcontent.com:aud"
+            variable = "token.actions.githubusercontent.com:aud"
             values = ["sts.amazonaws.com"]
         }
 
